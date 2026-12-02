@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-01T12:42:42.091Z",
-  "date": "2026-11-01",
+  "generatedAt": "2026-12-02T01:10:16.998Z",
+  "date": "2026-12-02",
   "summary": {
     "reposScanned": 50,
     "reposFailed": 0,
-    "filesScanned": 134957,
-    "totalFindings": 1038,
+    "filesScanned": 150504,
+    "totalFindings": 1284,
     "medianFindingsPerRepo": 10,
     "reposWithZeroFindings": 3
   },
@@ -15,29 +15,29 @@
       "title": "Identity & Privilege Abuse",
       "severity": "critical",
       "framework": "OWASP ASI",
-      "reposAffected": 35,
-      "findings": 256,
+      "reposAffected": 36,
+      "findings": 321,
       "repoTags": {
-        "framework": 9,
+        "framework": 10,
         "multi-agent": 3,
         "autonomous": 3,
-        "application": 4,
-        "code-exec": 5,
+        "code-exec": 6,
         "computer-use": 1,
         "gateway": 1,
         "tooling": 1,
         "mcp": 1,
-        "platform": 7
+        "platform": 7,
+        "application": 3
       },
-      "topRepoSharePct": 16
+      "topRepoSharePct": 14
     },
     {
       "ruleId": "ASI05",
       "title": "Unexpected Code Execution (RCE)",
       "severity": "critical",
       "framework": "OWASP ASI",
-      "reposAffected": 26,
-      "findings": 172,
+      "reposAffected": 27,
+      "findings": 194,
       "repoTags": {
         "framework": 9,
         "multi-agent": 1,
@@ -45,45 +45,45 @@
         "code-exec": 2,
         "computer-use": 2,
         "gateway": 1,
+        "tooling": 1,
         "platform": 6,
         "application": 2,
         "governance": 1
       },
-      "topRepoSharePct": 23
+      "topRepoSharePct": 21
     },
     {
       "ruleId": "ASI01",
       "title": "Agent Goal Hijack",
       "severity": "critical",
       "framework": "OWASP ASI",
-      "reposAffected": 21,
-      "findings": 101,
+      "reposAffected": 22,
+      "findings": 115,
       "repoTags": {
         "framework": 7,
         "multi-agent": 1,
         "autonomous": 2,
         "code-exec": 1,
-        "computer-use": 1,
+        "computer-use": 2,
         "gateway": 1,
         "tooling": 1,
         "platform": 5,
         "application": 2
       },
-      "topRepoSharePct": 23
+      "topRepoSharePct": 19
     },
     {
       "ruleId": "ASI07",
       "title": "Insecure Inter-Agent Communication",
       "severity": "high",
       "framework": "OWASP ASI",
-      "reposAffected": 21,
-      "findings": 74,
+      "reposAffected": 20,
+      "findings": 94,
       "repoTags": {
         "framework": 6,
         "multi-agent": 3,
         "autonomous": 1,
         "code-exec": 1,
-        "computer-use": 1,
         "gateway": 1,
         "tooling": 1,
         "platform": 5,
@@ -97,13 +97,13 @@
       "title": "Agentic Supply Chain Vulnerabilities",
       "severity": "high",
       "framework": "OWASP ASI",
-      "reposAffected": 19,
-      "findings": 258,
+      "reposAffected": 18,
+      "findings": 277,
       "repoTags": {
         "framework": 2,
         "autonomous": 1,
         "code-exec": 1,
-        "computer-use": 2,
+        "computer-use": 1,
         "memory": 1,
         "gateway": 1,
         "tooling": 1,
@@ -112,24 +112,58 @@
         "application": 3,
         "governance": 1
       },
-      "topRepoSharePct": 38
+      "topRepoSharePct": 41
+    },
+    {
+      "ruleId": "LLM05",
+      "title": "Improper Output Handling",
+      "severity": "high",
+      "framework": "OWASP LLM",
+      "reposAffected": 9,
+      "findings": 13,
+      "repoTags": {
+        "framework": 2,
+        "autonomous": 2,
+        "application": 2,
+        "governance": 1,
+        "code-exec": 1,
+        "platform": 1
+      },
+      "topRepoSharePct": 23
     },
     {
       "ruleId": "EUAIA-52",
       "title": "Article 50 - Disclosure that the user is interacting with an AI system",
       "severity": "high",
       "framework": "EU AI Act Art. 50",
-      "reposAffected": 11,
-      "findings": 11,
+      "reposAffected": 9,
+      "findings": 9,
       "repoTags": {
-        "framework": 4,
+        "framework": 3,
         "multi-agent": 1,
         "code-exec": 1,
         "tooling": 1,
-        "platform": 3,
+        "platform": 2,
         "application": 1
       },
-      "topRepoSharePct": 9
+      "topRepoSharePct": 11
+    },
+    {
+      "ruleId": "ASI09",
+      "title": "Human-Agent Trust Exploitation",
+      "severity": "high",
+      "framework": "OWASP ASI",
+      "reposAffected": 8,
+      "findings": 148,
+      "repoTags": {
+        "multi-agent": 1,
+        "autonomous": 1,
+        "code-exec": 2,
+        "application": 1,
+        "platform": 2,
+        "governance": 1
+      },
+      "topRepoSharePct": 72
     },
     {
       "ruleId": "LLM02",
@@ -147,52 +181,21 @@
       "topRepoSharePct": 26
     },
     {
-      "ruleId": "LLM05",
-      "title": "Improper Output Handling",
-      "severity": "high",
-      "framework": "OWASP LLM",
-      "reposAffected": 8,
-      "findings": 12,
-      "repoTags": {
-        "framework": 2,
-        "autonomous": 2,
-        "application": 2,
-        "governance": 1,
-        "code-exec": 1
-      },
-      "topRepoSharePct": 25
-    },
-    {
-      "ruleId": "LLM01",
-      "title": "Prompt Injection",
+      "ruleId": "LLM06",
+      "title": "Excessive Agency",
       "severity": "critical",
       "framework": "OWASP LLM",
-      "reposAffected": 8,
-      "findings": 8,
-      "repoTags": {
-        "framework": 2,
-        "multi-agent": 2,
-        "autonomous": 2,
-        "computer-use": 1,
-        "code-exec": 1
-      },
-      "topRepoSharePct": 13
-    },
-    {
-      "ruleId": "ASI09",
-      "title": "Human-Agent Trust Exploitation",
-      "severity": "high",
-      "framework": "OWASP ASI",
       "reposAffected": 7,
-      "findings": 38,
+      "findings": 33,
       "repoTags": {
-        "multi-agent": 1,
-        "code-exec": 2,
+        "framework": 1,
+        "gateway": 1,
+        "tooling": 1,
         "application": 1,
-        "platform": 2,
-        "governance": 1
+        "governance": 1,
+        "platform": 2
       },
-      "topRepoSharePct": 39
+      "topRepoSharePct": 55
     },
     {
       "ruleId": "LLM10",
@@ -227,20 +230,19 @@
       "topRepoSharePct": 25
     },
     {
-      "ruleId": "LLM06",
-      "title": "Excessive Agency",
+      "ruleId": "LLM01",
+      "title": "Prompt Injection",
       "severity": "critical",
       "framework": "OWASP LLM",
       "reposAffected": 6,
-      "findings": 34,
+      "findings": 6,
       "repoTags": {
         "framework": 1,
-        "gateway": 1,
-        "application": 1,
-        "governance": 1,
-        "platform": 2
+        "multi-agent": 2,
+        "autonomous": 2,
+        "code-exec": 1
       },
-      "topRepoSharePct": 65
+      "topRepoSharePct": 17
     },
     {
       "ruleId": "EUAIA-50",
@@ -310,7 +312,7 @@
   "byTag": {
     "framework": {
       "repos": 17,
-      "findings": 163
+      "findings": 210
     },
     "multi-agent": {
       "repos": 4,
@@ -318,39 +320,39 @@
     },
     "autonomous": {
       "repos": 4,
-      "findings": 95
+      "findings": 104
     },
     "application": {
       "repos": 4,
-      "findings": 217
+      "findings": 355
     },
     "code-exec": {
       "repos": 7,
-      "findings": 61
+      "findings": 62
     },
     "computer-use": {
       "repos": 2,
-      "findings": 16
+      "findings": 19
     },
     "memory": {
       "repos": 1,
-      "findings": 21
+      "findings": 22
     },
     "gateway": {
       "repos": 1,
-      "findings": 73
+      "findings": 81
     },
     "tooling": {
       "repos": 1,
-      "findings": 25
+      "findings": 40
     },
     "mcp": {
       "repos": 1,
-      "findings": 7
+      "findings": 8
     },
     "platform": {
       "repos": 7,
-      "findings": 279
+      "findings": 302
     },
     "governance": {
       "repos": 1,
@@ -362,8 +364,8 @@
       "slug": "langchain-ai/langgraph",
       "tag": "framework",
       "lang": "python",
-      "filesScanned": 290,
-      "durationMs": 810,
+      "filesScanned": 291,
+      "durationMs": 653,
       "findings": 5,
       "rulesTriggered": [
         "ASI03",
@@ -375,8 +377,8 @@
       "slug": "langchain-ai/langchain",
       "tag": "framework",
       "lang": "python",
-      "filesScanned": 1922,
-      "durationMs": 1977,
+      "filesScanned": 1935,
+      "durationMs": 1619,
       "findings": 0,
       "rulesTriggered": []
     },
@@ -385,7 +387,7 @@
       "tag": "framework",
       "lang": "python",
       "filesScanned": 371,
-      "durationMs": 1276,
+      "durationMs": 1026,
       "findings": 1,
       "rulesTriggered": [
         "LLM10"
@@ -395,8 +397,8 @@
       "slug": "crewAIInc/crewAI",
       "tag": "framework",
       "lang": "python",
-      "filesScanned": 1017,
-      "durationMs": 1661,
+      "filesScanned": 1051,
+      "durationMs": 1432,
       "findings": 3,
       "rulesTriggered": [
         "ASI01",
@@ -409,7 +411,7 @@
       "tag": "framework",
       "lang": "python",
       "filesScanned": 1039,
-      "durationMs": 1173,
+      "durationMs": 896,
       "findings": 4,
       "rulesTriggered": [
         "ASI05",
@@ -420,9 +422,9 @@
       "slug": "microsoft/semantic-kernel",
       "tag": "framework",
       "lang": "csharp",
-      "filesScanned": 3679,
-      "durationMs": 3776,
-      "findings": 25,
+      "filesScanned": 3688,
+      "durationMs": 2970,
+      "findings": 27,
       "rulesTriggered": [
         "ASI01",
         "ASI03",
@@ -434,8 +436,8 @@
       "slug": "huggingface/smolagents",
       "tag": "framework",
       "lang": "python",
-      "filesScanned": 31,
-      "durationMs": 194,
+      "filesScanned": 32,
+      "durationMs": 152,
       "findings": 4,
       "rulesTriggered": [
         "ASI02",
@@ -448,9 +450,9 @@
       "slug": "pydantic/pydantic-ai",
       "tag": "framework",
       "lang": "python",
-      "filesScanned": 1303,
-      "durationMs": 4011,
-      "findings": 12,
+      "filesScanned": 1744,
+      "durationMs": 4109,
+      "findings": 51,
       "rulesTriggered": [
         "ASI01",
         "ASI03",
@@ -462,7 +464,7 @@
       "tag": "framework",
       "lang": "python",
       "filesScanned": 566,
-      "durationMs": 1371,
+      "durationMs": 1095,
       "findings": 17,
       "rulesTriggered": [
         "ASI05",
@@ -476,9 +478,9 @@
       "slug": "agno-agi/agno",
       "tag": "framework",
       "lang": "python",
-      "filesScanned": 3853,
-      "durationMs": 5441,
-      "findings": 28,
+      "filesScanned": 3950,
+      "durationMs": 4782,
+      "findings": 29,
       "rulesTriggered": [
         "ASI01",
         "ASI03",
@@ -491,7 +493,7 @@
       "tag": "framework",
       "lang": "python",
       "filesScanned": 2,
-      "durationMs": 20,
+      "durationMs": 13,
       "findings": 0,
       "rulesTriggered": []
     },
@@ -499,9 +501,9 @@
       "slug": "stanfordnlp/dspy",
       "tag": "framework",
       "lang": "python",
-      "filesScanned": 287,
-      "durationMs": 823,
-      "findings": 7,
+      "filesScanned": 288,
+      "durationMs": 684,
+      "findings": 6,
       "rulesTriggered": [
         "ASI01",
         "ASI07"
@@ -511,8 +513,8 @@
       "slug": "run-llama/llama_index",
       "tag": "framework",
       "lang": "python",
-      "filesScanned": 2780,
-      "durationMs": 2405,
+      "filesScanned": 2782,
+      "durationMs": 1941,
       "findings": 17,
       "rulesTriggered": [
         "ASI03",
@@ -525,8 +527,8 @@
       "slug": "deepset-ai/haystack",
       "tag": "framework",
       "lang": "python",
-      "filesScanned": 1908,
-      "durationMs": 1140,
+      "filesScanned": 2042,
+      "durationMs": 954,
       "findings": 2,
       "rulesTriggered": [
         "ASI03",
@@ -537,8 +539,8 @@
       "slug": "google/adk-python",
       "tag": "framework",
       "lang": "python",
-      "filesScanned": 1473,
-      "durationMs": 2204,
+      "filesScanned": 1490,
+      "durationMs": 1823,
       "findings": 10,
       "rulesTriggered": [
         "ASI03",
@@ -551,29 +553,28 @@
       "slug": "strands-agents/sdk-python",
       "tag": "framework",
       "lang": "python",
-      "filesScanned": 1305,
-      "durationMs": 2156,
-      "findings": 20,
+      "filesScanned": 1863,
+      "durationMs": 2876,
+      "findings": 27,
       "rulesTriggered": [
         "ASI01",
+        "ASI03",
         "ASI04",
         "ASI05",
-        "ASI07",
-        "EUAIA-52"
+        "ASI07"
       ]
     },
     {
       "slug": "livekit/agents",
       "tag": "framework",
       "lang": "python",
-      "filesScanned": 875,
-      "durationMs": 1622,
-      "findings": 8,
+      "filesScanned": 962,
+      "durationMs": 1495,
+      "findings": 7,
       "rulesTriggered": [
         "ASI01",
         "ASI03",
-        "ASI05",
-        "LLM01"
+        "ASI05"
       ]
     },
     {
@@ -581,7 +582,7 @@
       "tag": "multi-agent",
       "lang": "python",
       "filesScanned": 8,
-      "durationMs": 26,
+      "durationMs": 19,
       "findings": 6,
       "rulesTriggered": [
         "ASI02",
@@ -597,7 +598,7 @@
       "tag": "multi-agent",
       "lang": "python",
       "filesScanned": 39,
-      "durationMs": 29,
+      "durationMs": 21,
       "findings": 9,
       "rulesTriggered": [
         "ASI02",
@@ -614,7 +615,7 @@
       "tag": "multi-agent",
       "lang": "python",
       "filesScanned": 584,
-      "durationMs": 697,
+      "durationMs": 557,
       "findings": 28,
       "rulesTriggered": [
         "ASI05",
@@ -629,7 +630,7 @@
       "tag": "multi-agent",
       "lang": "python",
       "filesScanned": 258,
-      "durationMs": 476,
+      "durationMs": 385,
       "findings": 9,
       "rulesTriggered": [
         "ASI01",
@@ -642,7 +643,7 @@
       "tag": "autonomous",
       "lang": "python",
       "filesScanned": 403,
-      "durationMs": 487,
+      "durationMs": 378,
       "findings": 17,
       "rulesTriggered": [
         "ASI05",
@@ -655,14 +656,15 @@
       "slug": "Significant-Gravitas/AutoGPT",
       "tag": "autonomous",
       "lang": "python",
-      "filesScanned": 4817,
-      "durationMs": 6521,
-      "findings": 58,
+      "filesScanned": 5800,
+      "durationMs": 6230,
+      "findings": 67,
       "rulesTriggered": [
         "ASI01",
         "ASI03",
         "ASI05",
         "ASI07",
+        "ASI09",
         "LLM02",
         "LLM05"
       ]
@@ -672,7 +674,7 @@
       "tag": "autonomous",
       "lang": "python",
       "filesScanned": 41,
-      "durationMs": 110,
+      "durationMs": 92,
       "findings": 5,
       "rulesTriggered": [
         "ASI02",
@@ -685,7 +687,7 @@
       "tag": "autonomous",
       "lang": "typescript",
       "filesScanned": 449,
-      "durationMs": 302,
+      "durationMs": 223,
       "findings": 15,
       "rulesTriggered": [
         "ASI01",
@@ -699,11 +701,10 @@
       "slug": "assafelovic/gpt-researcher",
       "tag": "application",
       "lang": "python",
-      "filesScanned": 356,
-      "durationMs": 851,
-      "findings": 2,
+      "filesScanned": 403,
+      "durationMs": 703,
+      "findings": 1,
       "rulesTriggered": [
-        "ASI03",
         "LLM05"
       ]
     },
@@ -711,8 +712,8 @@
       "slug": "OpenInterpreter/open-interpreter",
       "tag": "code-exec",
       "lang": "python",
-      "filesScanned": 4483,
-      "durationMs": 9729,
+      "filesScanned": 4509,
+      "durationMs": 7790,
       "findings": 42,
       "rulesTriggered": [
         "ASI03",
@@ -726,7 +727,7 @@
       "tag": "code-exec",
       "lang": "python",
       "filesScanned": 138,
-      "durationMs": 223,
+      "durationMs": 158,
       "findings": 1,
       "rulesTriggered": [
         "ASI03"
@@ -736,10 +737,11 @@
       "slug": "All-Hands-AI/OpenHands",
       "tag": "code-exec",
       "lang": "python",
-      "filesScanned": 1512,
-      "durationMs": 1841,
-      "findings": 5,
+      "filesScanned": 1663,
+      "durationMs": 1661,
+      "findings": 6,
       "rulesTriggered": [
+        "ASI03",
         "ASI04",
         "ASI05",
         "EUAIA-52"
@@ -750,7 +752,7 @@
       "tag": "code-exec",
       "lang": "python",
       "filesScanned": 157,
-      "durationMs": 469,
+      "durationMs": 364,
       "findings": 2,
       "rulesTriggered": [
         "ASI01",
@@ -761,8 +763,8 @@
       "slug": "e2b-dev/E2B",
       "tag": "code-exec",
       "lang": "typescript",
-      "filesScanned": 447,
-      "durationMs": 768,
+      "filesScanned": 485,
+      "durationMs": 706,
       "findings": 0,
       "rulesTriggered": []
     },
@@ -770,28 +772,26 @@
       "slug": "browser-use/browser-use",
       "tag": "computer-use",
       "lang": "python",
-      "filesScanned": 193,
-      "durationMs": 735,
-      "findings": 3,
+      "filesScanned": 68,
+      "durationMs": 210,
+      "findings": 7,
       "rulesTriggered": [
+        "ASI01",
         "ASI04",
-        "ASI05",
-        "LLM01"
+        "ASI05"
       ]
     },
     {
       "slug": "Skyvern-AI/skyvern",
       "tag": "computer-use",
       "lang": "python",
-      "filesScanned": 3357,
-      "durationMs": 6568,
-      "findings": 13,
+      "filesScanned": 3524,
+      "durationMs": 5789,
+      "findings": 12,
       "rulesTriggered": [
         "ASI01",
         "ASI03",
-        "ASI04",
-        "ASI05",
-        "ASI07"
+        "ASI05"
       ]
     },
     {
@@ -799,8 +799,8 @@
       "tag": "memory",
       "lang": "python",
       "filesScanned": 720,
-      "durationMs": 1491,
-      "findings": 21,
+      "durationMs": 1179,
+      "findings": 22,
       "rulesTriggered": [
         "ASI04"
       ]
@@ -809,9 +809,9 @@
       "slug": "BerriAI/litellm",
       "tag": "gateway",
       "lang": "python",
-      "filesScanned": 6087,
-      "durationMs": 11681,
-      "findings": 73,
+      "filesScanned": 7728,
+      "durationMs": 12211,
+      "findings": 81,
       "rulesTriggered": [
         "ASI01",
         "ASI03",
@@ -826,24 +826,26 @@
       "slug": "ComposioHQ/composio",
       "tag": "tooling",
       "lang": "python",
-      "filesScanned": 1121,
-      "durationMs": 1388,
-      "findings": 25,
+      "filesScanned": 1295,
+      "durationMs": 1272,
+      "findings": 40,
       "rulesTriggered": [
         "ASI01",
         "ASI03",
         "ASI04",
+        "ASI05",
         "ASI07",
-        "EUAIA-52"
+        "EUAIA-52",
+        "LLM06"
       ]
     },
     {
       "slug": "modelcontextprotocol/servers",
       "tag": "mcp",
       "lang": "typescript",
-      "filesScanned": 155,
-      "durationMs": 421,
-      "findings": 7,
+      "filesScanned": 184,
+      "durationMs": 393,
+      "findings": 8,
       "rulesTriggered": [
         "ASI03",
         "ASI04"
@@ -853,9 +855,9 @@
       "slug": "langgenius/dify",
       "tag": "platform",
       "lang": "typescript",
-      "filesScanned": 9565,
-      "durationMs": 11925,
-      "findings": 26,
+      "filesScanned": 10532,
+      "durationMs": 11043,
+      "findings": 29,
       "rulesTriggered": [
         "ASI01",
         "ASI03",
@@ -869,7 +871,7 @@
       "tag": "platform",
       "lang": "typescript",
       "filesScanned": 1768,
-      "durationMs": 2751,
+      "durationMs": 2187,
       "findings": 39,
       "rulesTriggered": [
         "ASI03",
@@ -882,8 +884,8 @@
       "slug": "Mintplex-Labs/anything-llm",
       "tag": "platform",
       "lang": "typescript",
-      "filesScanned": 1226,
-      "durationMs": 2293,
+      "filesScanned": 1257,
+      "durationMs": 1924,
       "findings": 25,
       "rulesTriggered": [
         "ASI01",
@@ -897,9 +899,9 @@
       "slug": "danny-avila/LibreChat",
       "tag": "application",
       "lang": "typescript",
-      "filesScanned": 4078,
-      "durationMs": 7522,
-      "findings": 51,
+      "filesScanned": 4918,
+      "durationMs": 6897,
+      "findings": 61,
       "rulesTriggered": [
         "ASI01",
         "ASI03",
@@ -913,9 +915,9 @@
       "slug": "lobehub/lobe-chat",
       "tag": "application",
       "lang": "typescript",
-      "filesScanned": 15370,
-      "durationMs": 20039,
-      "findings": 154,
+      "filesScanned": 18260,
+      "durationMs": 19202,
+      "findings": 283,
       "rulesTriggered": [
         "ASI01",
         "ASI03",
@@ -930,16 +932,15 @@
       "slug": "onyx-dot-app/onyx",
       "tag": "platform",
       "lang": "python",
-      "filesScanned": 5217,
-      "durationMs": 6870,
-      "findings": 30,
+      "filesScanned": 6236,
+      "durationMs": 6991,
+      "findings": 47,
       "rulesTriggered": [
         "ASI01",
         "ASI03",
         "ASI04",
         "ASI05",
-        "ASI07",
-        "EUAIA-52"
+        "ASI07"
       ]
     },
     {
@@ -947,7 +948,7 @@
       "tag": "code-exec",
       "lang": "python",
       "filesScanned": 225,
-      "durationMs": 219,
+      "durationMs": 160,
       "findings": 3,
       "rulesTriggered": [
         "ASI03",
@@ -960,7 +961,7 @@
       "tag": "platform",
       "lang": "typescript",
       "filesScanned": 65,
-      "durationMs": 283,
+      "durationMs": 213,
       "findings": 5,
       "rulesTriggered": [
         "ASI02",
@@ -975,7 +976,7 @@
       "tag": "application",
       "lang": "python",
       "filesScanned": 716,
-      "durationMs": 1525,
+      "durationMs": 1203,
       "findings": 10,
       "rulesTriggered": [
         "ASI03",
@@ -986,8 +987,8 @@
       "slug": "microsoft/agent-governance-toolkit",
       "tag": "governance",
       "lang": "typescript",
-      "filesScanned": 1825,
-      "durationMs": 3329,
+      "filesScanned": 1826,
+      "durationMs": 2687,
       "findings": 29,
       "rulesTriggered": [
         "ASI04",
@@ -1004,7 +1005,7 @@
       "tag": "code-exec",
       "lang": "python",
       "filesScanned": 23,
-      "durationMs": 43,
+      "durationMs": 33,
       "findings": 8,
       "rulesTriggered": [
         "ASI02",
@@ -1019,9 +1020,9 @@
       "slug": "activepieces/activepieces",
       "tag": "platform",
       "lang": "typescript",
-      "filesScanned": 30482,
-      "durationMs": 24569,
-      "findings": 49,
+      "filesScanned": 34068,
+      "durationMs": 26180,
+      "findings": 47,
       "rulesTriggered": [
         "ASI01",
         "ASI03",
@@ -1029,6 +1030,7 @@
         "ASI05",
         "ASI07",
         "LLM02",
+        "LLM05",
         "LLM06"
       ]
     },
@@ -1036,9 +1038,9 @@
       "slug": "n8n-io/n8n",
       "tag": "platform",
       "lang": "typescript",
-      "filesScanned": 16371,
-      "durationMs": 15237,
-      "findings": 105,
+      "filesScanned": 18058,
+      "durationMs": 13793,
+      "findings": 110,
       "rulesTriggered": [
         "ASI01",
         "ASI03",

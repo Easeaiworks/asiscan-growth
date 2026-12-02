@@ -138,5 +138,33 @@
         "reposAffected": 19
       }
     ]
+  },
+  {
+    "date": "2026-12-02",
+    "reposScanned": 50,
+    "filesScanned": 150504,
+    "totalFindings": 1284,
+    "top": [
+      {
+        "ruleId": "ASI03",
+        "reposAffected": 36
+      },
+      {
+        "ruleId": "ASI05",
+        "reposAffected": 27
+      },
+      {
+        "ruleId": "ASI01",
+        "reposAffected": 22
+      },
+      {
+        "ruleId": "ASI07",
+        "reposAffected": 20
+      },
+      {
+        "ruleId": "ASI04",
+        "reposAffected": 18
+      }
+    ]
   }
 ]
